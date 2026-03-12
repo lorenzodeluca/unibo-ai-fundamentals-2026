@@ -1,5 +1,3 @@
-package it.unibo.aima.missionari;
-
 import aima.core.agent.Action;
 import aima.core.agent.impl.DynamicAction;
 import aima.core.search.framework.problem.ActionsFunction;

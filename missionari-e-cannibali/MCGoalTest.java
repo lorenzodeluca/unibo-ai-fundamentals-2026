@@ -1,5 +1,3 @@
-package it.unibo.aima.missionari;
-
 import aima.core.search.framework.problem.GoalTest;
 
 public class MCGoalTest implements GoalTest {

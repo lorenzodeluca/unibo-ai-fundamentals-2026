@@ -1,5 +1,3 @@
-package it.unibo.aima.missionari;
-
 import aima.core.search.framework.SearchAgent;
 import aima.core.search.framework.problem.Problem;
 import aima.core.search.framework.qsearch.GraphSearch;

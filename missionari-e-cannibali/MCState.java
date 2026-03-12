@@ -1,5 +1,3 @@
-package it.unibo.aima.missionari;
-
 import java.util.Objects;
 
 public class MCState {
